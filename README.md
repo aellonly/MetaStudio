@@ -24,6 +24,7 @@ Built with **Tauri 2**, **React + TypeScript**, **Vite**, **Rust**, **SQLite**, 
 7. [Storage, Performance & Safety Guarantees](#storage-performance--safety-guarantees)
 8. [Automated Testing](#automated-testing)
 9. [Troubleshooting](#troubleshooting)
+10. [License](#license)
 
 ---
 
@@ -308,3 +309,11 @@ cargo test --manifest-path src-tauri/Cargo.toml
   For formats WebView2 cannot natively decode (such as `.heic`, `.tiff`, or RAW images), MetaStudio automatically falls back to generating a cached preview thumbnail via FFmpeg/Rust.
 - **NSIS installer build fails**:
   Verify `makensis.exe` (NSIS) and WebView2 Runtime are installed on Windows before running `npx tauri build`.
+
+---
+
+## License
+
+MetaStudio's source code is licensed under the [MIT License](LICENSE).
+
+External CLI tools invoked by MetaStudio (**FFmpeg**, **FFprobe**, and **ExifTool**) are not bundled in this repository and remain subject to their own respective licenses when installed separately by the user.

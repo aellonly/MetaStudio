@@ -2,7 +2,9 @@
 name = "metastudio"
 version = "0.1.0"
 description = "MetaStudio — Windows Media, Metadata, Rename, Convert & Thumbnail Desktop Studio"
-authors = ["MetaStudio"]
+authors = ["aellonly"]
+license = "MIT"
+repository = "https://github.com/aellonly/MetaStudio"
 edition = "2021"
 
 [lib]

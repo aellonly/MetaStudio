@@ -2,6 +2,12 @@
   "name": "metastudio",
   "private": true,
   "version": "0.1.0",
+  "description": "MetaStudio — Windows Desktop Media Workbench (Tauri 2, React, TypeScript, Rust, SQLite, FFmpeg, ExifTool)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aellonly/MetaStudio.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
