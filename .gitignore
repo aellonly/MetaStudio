@@ -1,0 +1,16 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# SQLite & OS files
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+Thumbs.db
